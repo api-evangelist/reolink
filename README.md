@@ -151,6 +151,22 @@ Postman and Open Collection request collections.
 - [Reolink Camera HTTP AI System API](https://apis.io/collections/reolink/open-reolink-system-api/)
 - [Reolink Camera HTTP AI Video API](https://apis.io/collections/reolink/open-reolink-video-api/)
 
+#### Overlays (11)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Reolink Ai Api Phrasing Overlay](https://apis.io/overlays/reolink/reolink-ai-api-phrasing-overlay/)
+- [Reolink Alarm Api Phrasing Overlay](https://apis.io/overlays/reolink/reolink-alarm-api-phrasing-overlay/)
+- [Reolink Authentication Api Phrasing Overlay](https://apis.io/overlays/reolink/reolink-authentication-api-phrasing-overlay/)
+- [Reolink Encoding Api Phrasing Overlay](https://apis.io/overlays/reolink/reolink-encoding-api-phrasing-overlay/)
+- [Reolink Led Api Phrasing Overlay](https://apis.io/overlays/reolink/reolink-led-api-phrasing-overlay/)
+- [Reolink Network Api Phrasing Overlay](https://apis.io/overlays/reolink/reolink-network-api-phrasing-overlay/)
+- [Reolink Ptz Api Phrasing Overlay](https://apis.io/overlays/reolink/reolink-ptz-api-phrasing-overlay/)
+- [Reolink Recording Api Phrasing Overlay](https://apis.io/overlays/reolink/reolink-recording-api-phrasing-overlay/)
+- [Reolink Security Api Phrasing Overlay](https://apis.io/overlays/reolink/reolink-security-api-phrasing-overlay/)
+- [Reolink System Api Phrasing Overlay](https://apis.io/overlays/reolink/reolink-system-api-phrasing-overlay/)
+- [Reolink Video Api Phrasing Overlay](https://apis.io/overlays/reolink/reolink-video-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -194,18 +210,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 32.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 57.9 |
+| Contract quality | 63.1 |
 | Contract governance | 27.3 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.2** — agent-aware
+**Agent readiness 20.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -228,8 +244,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reolink/](https://apis.io/providers/reolink/).
 

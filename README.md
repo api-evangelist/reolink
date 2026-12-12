@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Reolink is a provider of security cameras and smart home surveillance technology. Their cameras offer an HTTP API that enables direct device control and configuration through JSON-based POST requests. The API supports comprehensive camera management including PTZ control, video encoding settings, recording search and playback, motion and AI-powered object detection, network configuration, LED control, and user authentication. The API is accessible on the local network via the device IP address.
+Reolink is a global provider of security cameras and smart home surveillance solutions, offering a range of indoor and outdoor devices that integrate with cloud services and local networks. Their products include PoE, Wi‑Fi, and battery‑powered cameras, video doorbells, and home hub systems. The company supplies an HTTP‑based API for direct device control, configuration, and video management, supporting PTZ movement, encoding settings, recording search, playback, motion detection, AI‑powered object detection, network setup, LED control, and user authentication. The API is primarily intended for local‑network access but can be leveraged through cloud integrations for remote monitoring and automation. The platform emphasizes ease of installation, robust firmware updates, and compatibility with major smart‑home ecosystems.
 
 **Areas:** IoT · Security Cameras · Surveillance · Smart Home · AI Detection
 
@@ -206,6 +206,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://reolink.com)
 - [Support](https://support.reolink.com/)
 - [Blog](https://reolink.com/blog/)
+- [Terms of service](https://reolink.com/terms-conditions)
+- [Privacy policy](https://reolink.com/privacy-policy)
 - [GitHub](https://github.com/ReolinkCameraAPI)
 
 ## API Evangelist rating
